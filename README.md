@@ -7,7 +7,7 @@
 
   <p>
     My projects and creations all live at
-    <a href="https://kairenportfolio.vercel.app/">kairenportfolio.vercel.app</a>.
+    <a href="https://kairenportfolio.vercel.app/">kairen portfolio</a>.
   </p>
 
 </div>
