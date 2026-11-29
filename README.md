@@ -1,10 +1,6 @@
 
-<div align="center">
-
-  <img src="./banner.png" width="100%" alt="Kairen">
-
-  <br>
-
-  <p>Projects, scripts, and experiments.</p>
-
-</div>
+<p align="center">
+  <a href="https://kairenportfolio.vercel.app/">Portfolio</a>
+  &nbsp;·&nbsp;
+  <a href="https://www.index-code.xyz/">Index Code</a>
+</p>
